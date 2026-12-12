@@ -1,0 +1,5 @@
+/prefill-lab
+/prefill-lab.exe
+*.test
+*.pprof
+coverage.out
