@@ -1,0 +1,7 @@
+{"arrival_us":0,"tenant":"docs","prefix_blocks":[11,12,13],"prompt_tokens":192,"output_tokens":24}
+{"arrival_us":22000,"tenant":"docs","prefix_blocks":[11,12,13],"prompt_tokens":224,"output_tokens":30}
+{"arrival_us":24000,"tenant":"docs","prefix_blocks":[11,12,74],"prompt_tokens":176,"output_tokens":20}
+{"arrival_us":25000,"tenant":"support","prefix_blocks":[11,12,13],"prompt_tokens":208,"output_tokens":40}
+{"arrival_us":26000,"tenant":"docs","prefix_blocks":[11,12,13],"prompt_tokens":256,"output_tokens":32}
+{"arrival_us":32000,"tenant":"docs","prefix_blocks":[11,12,13],"prompt_tokens":208,"output_tokens":20}
+{"arrival_us":90000,"tenant":"support","prefix_blocks":[11,12,13],"prompt_tokens":224,"output_tokens":28}
